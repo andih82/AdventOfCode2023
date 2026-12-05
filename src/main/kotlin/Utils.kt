@@ -8,10 +8,10 @@ open class Day(val day: Int, val year: Int = 2023) {
         get() = File("src/main/resources/$year/day$day.txt").readLines()
 
     val example1
-        get() = File("src/main/resources/$year/${day}_1ex.txt").readLines()
+        get() = File("src/main/resources/$year/day${day}_1ex.txt").readLines()
 
     val example2
-        get() = File("src/main/resources/$year/${day}_2ex.txt").readLines()
+        get() = File("src/main/resources/$year/day${day}_2ex.txt").readLines()
 
 
 }
