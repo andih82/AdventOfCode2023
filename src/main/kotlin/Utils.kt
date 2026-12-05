@@ -2,16 +2,16 @@ package aoc
 
 import java.io.File
 
-open class Day(val day: Int) {
+open class Day(val day: Int, val year: Int = 2023) {
 
     val puzzle
-        get() = File("src/main/resources/day$day.txt").readLines()
+        get() = File("src/main/resources/$year/day$day.txt").readLines()
 
     val example1
-        get() = File("src/main/resources/day${day}_1ex.txt").readLines()
+        get() = File("src/main/resources/$year/${day}_1ex.txt").readLines()
 
     val example2
-        get() = File("src/main/resources/day${day}_2ex.txt").readLines()
+        get() = File("src/main/resources/$year/${day}_2ex.txt").readLines()
 
 
 }
